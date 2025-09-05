@@ -1,0 +1,4 @@
+image.ppm
+build/
+.vscode/
+.DS_Store
